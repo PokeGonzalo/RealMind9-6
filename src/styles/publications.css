@@ -1,0 +1,203 @@
+.posts-container {
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            180deg,
+            #0f172a,
+            #1e293b
+        );
+
+    padding: 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+}
+
+/* ====================== */
+/* NUEVA PUBLICACIÓN */
+/* ====================== */
+
+.new-post {
+
+    width: 100%;
+
+    max-width: 700px;
+
+    background: #1e293b;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    margin-bottom: 30px;
+
+    box-shadow:
+        0 4px 10px rgba(0,0,0,0.3);
+}
+
+.new-post textarea {
+
+    width: 100%;
+
+    min-height: 120px;
+
+    resize: none;
+
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 15px;
+
+    font-size: 16px;
+
+    outline: none;
+
+    background: #334155;
+
+    color: white;
+
+    box-sizing: border-box;
+}
+
+.new-post textarea::placeholder {
+
+    color: #cbd5e1;
+}
+
+.new-post button {
+
+    margin-top: 15px;
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #8b5cf6;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.new-post button:hover {
+
+    background: #7c3aed;
+}
+
+/* ====================== */
+/* PUBLICACIONES */
+/* ====================== */
+
+.post-card {
+
+    width: 100%;
+
+    max-width: 700px;
+
+    background: #1e293b;
+
+    margin-bottom: 20px;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 4px 10px rgba(0,0,0,0.3);
+
+    color: white;
+}
+
+.post-card h3 {
+
+    margin: 0;
+
+    font-size: 18px;
+}
+
+.post-card small {
+
+    display: block;
+
+    margin-top: 5px;
+
+    margin-bottom: 15px;
+
+    color: #94a3b8;
+}
+
+.post-card p {
+
+    font-size: 16px;
+
+    line-height: 1.5;
+
+    margin-bottom: 15px;
+
+    word-wrap: break-word;
+}
+
+.post-card button {
+
+    border: none;
+
+    padding: 10px 15px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    background: #ef4444;
+
+    color: white;
+
+    transition: 0.3s;
+}
+
+.post-card button:hover {
+
+    background: #dc2626;
+}
+
+/* ====================== */
+/* RESPONSIVE */
+/* ====================== */
+
+@media (max-width: 768px) {
+
+    .posts-container {
+
+        padding: 15px;
+    }
+
+    .new-post,
+
+    .post-card {
+
+        width: 100%;
+    }
+
+    .post-card h3 {
+
+        font-size: 16px;
+    }
+
+    .post-card p {
+
+        font-size: 15px;
+    }
+}

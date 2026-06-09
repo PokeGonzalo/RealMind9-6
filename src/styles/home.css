@@ -1,0 +1,61 @@
+.home-container {
+
+    min-height: calc(100vh - 70px);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #1a1a2e,
+            #0b0b12
+        );
+}
+
+.category-list {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 250px);
+
+    gap: 20px;
+}
+
+.category-btn {
+
+    height: 120px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #7c3aed,
+            #9333ea
+        );
+
+    color: white;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.category-btn:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 8px 20px rgba(124,58,237,.4);
+}

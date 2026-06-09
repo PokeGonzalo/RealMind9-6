@@ -1,0 +1,94 @@
+.market-container {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #0f172a;
+
+    color: white;
+}
+
+.market-card {
+
+    width: 800px;
+
+    padding: 30px;
+}
+
+.plan-card {
+
+    border: 2px solid #333;
+
+    border-radius: 12px;
+
+    padding: 20px;
+
+    margin-bottom: 15px;
+
+    cursor: pointer;
+}
+
+.selected {
+
+    border-color: #8b5cf6;
+}
+
+.accept-btn {
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+}
+
+.store-container {
+
+    margin-top: 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.store-item {
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.1
+    );
+
+    border: 1px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.2
+        );
+}
+
+.store-item button {
+
+    margin-top: 10px;
+
+    padding: 10px 15px;
+
+    cursor: pointer;
+}
